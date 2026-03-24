@@ -10,3 +10,5 @@ app/*
 !app/.gitkeep
 runtime/*
 !runtime/.gitkeep
+__pycache__/
+*.py[cod]
